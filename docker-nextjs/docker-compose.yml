@@ -1,4 +1,5 @@
 version: '3.8'
+
 services:
   nextjs-app:
     build: .
@@ -11,4 +12,5 @@ services:
       - NODE_ENV=development
     stdin_open: true
     tty: true
-    command: npm run dev  # ← IMPORTANT: dev mode, nu start!
+    command: npm run dev
+
